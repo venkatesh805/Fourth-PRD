@@ -1,0 +1,17 @@
+Enter student name: venkatesh
+Enter daily budget: 4000
+Enter food expense: 3990
+Enter travel expense: 5000
+Enter study expense: 1000000
+Enter other expense: 50000
+---------- DAILY EXPENSE REPORT ----------
+
+Student Name      : venkatesh
+Daily Budget      : 4000.0
+Food Expense      : 3990.0
+Travel Expense    : 5000.0
+Study Expense     : 1000000.0
+Other Expense     : 50000.0
+Total Expense     : 1058990.0
+Exceeded Amount   : 1054990.0
+Budget Status     : Budget Exceeded
